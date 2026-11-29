@@ -1,0 +1,9 @@
+# ambiente virtual
+.venv/
+# caches do Python e do Jupyter
+__pycache__/
+.ipynb_checkpoints/
+# base de dados (o README terá o link para baixar)
+data/*.csv
+# arquivos de credenciais e variáveis de ambiente
+.env

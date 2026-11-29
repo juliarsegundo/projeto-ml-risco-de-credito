@@ -1,0 +1,11 @@
+pandas              # tabelas de dados
+numpy               # cálculos numéricos
+matplotlib          # gráficos
+seaborn             # gráficos estatísticos
+scikit-learn        # pipelines, modelos e métricas
+imbalanced-learn    # SMOTE para o desbalanceamento
+joblib              # salva o modelo treinado
+fastapi             # cria a API
+uvicorn[standard]   # servidor que executa a API
+pydantic            # valida os dados de entrada e saída
+ipykernel           # executa notebooks no VS Code
