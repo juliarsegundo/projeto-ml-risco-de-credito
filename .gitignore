@@ -7,3 +7,4 @@ __pycache__/
 data/*.csv
 # arquivos de credenciais e variáveis de ambiente
 .env
+data/processed/
