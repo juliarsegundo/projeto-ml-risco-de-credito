@@ -1,5 +1,8 @@
 # Projeto Final: Risco de Crédito
 
+## Apresentação - Vídeo
+Link para o vídeo do projeto no Drive: https://drive.google.com/file/d/18rtS3MgvJXQcXbngo-j2n4E4MROCsqLr/view?usp=sharing
+
 ## Contexto e objetivo de negócio
 Prever se um cliente ficará inadimplente (`loan_status = 1`) ou pagará em dia (`0`), para apoiar a decisão de crédito. Aprovar um mau pagador gera perda do valor emprestado; barrar um bom pagador faz o banco deixar de ganhar juros.
 
